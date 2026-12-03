@@ -39,7 +39,7 @@ val slf4jVersion = "2.0.20"
 val h2Version = "2.5.252"
 val byteBuddyVersion = "1.18.14"
 val objenesisVersion = "3.6"
-val bouncyCastleVersion = "1.86"
+val bouncyCastleVersion = "1.87"
 
 dependencies {
     implementation("com.fasterxml.jackson.dataformat:jackson-dataformat-yaml:${jacksonVersion}")
